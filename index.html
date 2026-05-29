@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instant Loan Cash – Quick Loan Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Instant Loan Cash</h1>
+    <p class="tagline">Fast, Secure, Transparent Loans</p>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Get the cash you need in minutes</h2>
+      <p>Simple 30‑minute interview, instant approval, and funds transferred directly to your account.</p>
+      <a href="#calculator" class="cta-button">Calculate Your Loan</a>
+    </div>
+  </section>
+
+  <section id="calculator" class="calculator-section">
+    <h2>Loan Calculator</h2>
+    <form id="loan-form" class="loan-form">
+      <div class="form-group">
+        <label for="amount">Loan Amount (USD)</label>
+        <input type="number" id="amount" name="amount" min="100" step="10" required />
+      </div>
+      <div class="form-group">
+        <label for="rate">Annual Interest Rate (%)</label>
+        <input type="number" id="rate" name="rate" min="0" step="0.1" value="5" required />
+      </div>
+      <div class="form-group">
+        <label for="term">Term (months)</label>
+        <input type="number" id="term" name="term" min="1" max="60" step="1" value="12" required />
+      </div>
+      <button type="submit" class="calc-button">Calculate</button>
+    </form>
+    <div id="result" class="result hidden">
+      <p>Monthly Payment: <strong id="monthly-pay"></strong></p>
+      <p>Total Payment: <strong id="total-pay"></strong></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Instant Loan Cash. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
